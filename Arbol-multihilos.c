@@ -1,10 +1,4 @@
 /*
-Autores: 
-    Aranda Marron Fernando 
-    Nieto Montes Aldo 
-    Cote Martinez Axel Fabian 
-    Sosa Cibrian Sebastian 
-Curso: Sistemas Operativos
 Fecha de elaboracion: 15/03/2026
 Descripcion: Este programa tiene el fin de acomodar un arbol en memoria y hacer una busqueda de nodos a traves de multiples hilos
 */
